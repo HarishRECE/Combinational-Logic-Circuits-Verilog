@@ -1,6 +1,6 @@
 # Combinational Logic Circuits in Verilog HDL
 
-This repository contains RTL (Dataflow) implementations, self-contained testbenches, and verified simulation waveforms for fundamental combinational digital logic circuits written in Verilog HDL.
+This repository contains RTL (Dataflow & behavioral) implementations, self-contained testbenches, and verified simulation waveforms for fundamental combinational digital logic circuits written in Verilog HDL.
 
 ## Repository Structure
 
@@ -8,7 +8,7 @@ This repository contains RTL (Dataflow) implementations, self-contained testbenc
 Combinational-Logic-Circuits-Verilog/
 ├── rtl/         # Verilog RTL design modules (.v)
 ├── tb/          # Verification testbenches (_tb.v)
-└── waveforms/   # EPWave timing simulation screenshots (.jpeg)
+└── waveforms/   # EPWave timing simulation screenshots (.jpeg,.png)
 ```
 ---
 
@@ -72,7 +72,7 @@ A behavioral 4-bit Arithmetic Logic Unit executing **24 distinct arithmetic, bit
 
 ## Tools & Workflow
 
-* **Hardware Description Language:** Verilog HDL (Dataflow Modeling)
+* **Hardware Description Language:** Verilog HDL (Dataflow and behavioral Modeling)
 * **Simulator:** Icarus Verilog 12.0 (EDA Playground)
 * **Waveform Viewer:** EPWave
 
